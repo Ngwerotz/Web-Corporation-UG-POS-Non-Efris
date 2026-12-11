@@ -1,4 +1,4 @@
-# Web Corporation POS
+# Web Corporation UG POS Non Efris
 
 Android till for a POS machine. It lives beside the desktop app in `opentill` and does not replace it.
 
